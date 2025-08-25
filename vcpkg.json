@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "boost-system",
+    "boost-thread",
+    "crow",
+    "fmt",
+    "openssl"
+  ]
+}
